@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Сборки и подпись
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+output.json
+bin/
+gen/
+out/
+
+# Логи и системные файлы
+*.log
+.DS_Store
+Thumbs.db

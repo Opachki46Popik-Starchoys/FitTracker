@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Фитнес-трекер</string>
+    <string name="cd_logo">Логотип приложения</string>
+
+    <!-- Навигация и заголовки -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_workouts">Тренировки</string>
+    <string name="nav_health">Показатели</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="title_login">Вход</string>
+    <string name="title_register">Регистрация</string>
+    <string name="title_add_workout">Новая тренировка</string>
+    <string name="title_edit_workout">Редактирование тренировки</string>
+    <string name="title_workout_detail">Тренировка</string>
+    <string name="title_add_metric">Показатели за день</string>
+    <string name="title_admin">Панель администратора</string>
+    <string name="tab_history">История</string>
+    <string name="tab_stats">Статистика</string>
+    <string name="tab_exercises">Упражнения</string>
+    <string name="tab_users">Пользователи</string>
+
+    <!-- Действия -->
+    <string name="action_login">Войти</string>
+    <string name="action_register">Зарегистрироваться</string>
+    <string name="action_to_register">Нет аккаунта? Зарегистрироваться</string>
+    <string name="action_to_login">Уже есть аккаунт? Войти</string>
+    <string name="action_logout">Выйти из аккаунта</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_edit">Редактировать</string>
+    <string name="action_undo">Отменить</string>
+    <string name="action_add_workout">Добавить тренировку</string>
+    <string name="action_add_metric">Внести показатели</string>
+    <string name="action_admin_panel">Панель администратора</string>
+    <string name="action_make_admin">Сделать админом</string>
+    <string name="action_make_client">Сделать клиентом</string>
+
+    <!-- Подсказки полей -->
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_full_name">Имя и фамилия</string>
+    <string name="hint_search">Поиск по названию упражнения</string>
+    <string name="hint_duration">Длительность, мин</string>
+    <string name="hint_notes">Заметка (необязательно)</string>
+    <string name="hint_weight">Вес, кг</string>
+    <string name="hint_pulse">Пульс в покое, уд/мин</string>
+    <string name="hint_steps">Шаги за день</string>
+    <string name="hint_sleep">Сон, часов</string>
+    <string name="hint_water">Выпито воды, мл</string>
+    <string name="hint_metric_replace">Если за выбранную дату запись уже есть, она будет заменена.</string>
+    <string name="hint_height">Рост, см</string>
+    <string name="hint_goal_weight">Желаемый вес, кг</string>
+    <string name="hint_steps_goal">Цель по шагам в день</string>
+    <string name="hint_ex_name">Название упражнения</string>
+    <string name="hint_ex_category">Категория</string>
+    <string name="hint_ex_muscle">Группа мышц</string>
+    <string name="hint_ex_kcal">Расход, ккал в минуту</string>
+    <string name="hint_ex_desc">Описание</string>
+    <string name="login_demo_hint">Демо-доступ: anna / user123 (клиент) и admin / admin123 (администратор)</string>
+
+    <!-- Главная -->
+    <string name="greeting">Привет, %1$s!</string>
+    <string name="home_subtitle">Ваша активность за сегодня и за неделю</string>
+    <string name="home_today">Сегодня</string>
+    <string name="home_week">За 7 дней</string>
+    <string name="home_health">Показатели здоровья</string>
+    <string name="label_workouts">тренировок</string>
+    <string name="label_time">времени</string>
+    <string name="label_burned">сожжено</string>
+    <string name="placeholder_zero">0</string>
+    <string name="no_metrics_yet">Показателей пока нет — внесите первую запись</string>
+    <string name="no_data">Нет данных</string>
+    <string name="latest_weight">Вес: %1$.1f кг (%2$s)</string>
+    <string name="steps_progress">Шаги: %1$d из %2$d</string>
+
+    <!-- Тренировки -->
+    <string name="all_categories">Все категории</string>
+    <string name="empty_workouts">Тренировок не найдено. Добавьте первую кнопкой «+».</string>
+    <string name="workout_meta">%1$s · %2$d мин</string>
+    <string name="workout_date_time">%1$s, %2$s</string>
+    <string name="kcal_value">%1$d ккал</string>
+    <string name="minutes_value">%1$d мин</string>
+    <string name="label_exercise">Упражнение</string>
+    <string name="label_date_value">Дата: %1$s</string>
+    <string name="label_time_value">Время: %1$s</string>
+    <string name="label_intensity_value">Интенсивность: %1$d из 5</string>
+    <string name="calories_estimate">Расход: ~%1$d ккал</string>
+    <string name="detail_category">Категория: %1$s</string>
+    <string name="detail_muscle">Группа мышц: %1$s</string>
+    <string name="detail_intensity">Интенсивность: %1$d из 5</string>
+    <string name="no_description">Описание отсутствует</string>
+    <string name="no_notes">Заметок нет</string>
+    <string name="dialog_delete_workout_title">Удалить тренировку?</string>
+    <string name="dialog_delete_workout_message">Запись будет удалена без возможности восстановления.</string>
+    <string name="msg_workout_saved">Тренировка сохранена</string>
+    <string name="msg_workout_deleted">Тренировка удалена</string>
+
+    <!-- Показатели -->
+    <string name="empty_metrics">Записей пока нет. Нажмите «+», чтобы внести показатели.</string>
+    <string name="weight_value">%1$.1f кг</string>
+    <string name="metric_details">Пульс %1$d · %2$d шагов · сон %3$.1f ч · вода %4$d мл</string>
+    <string name="msg_metric_saved">Показатели сохранены</string>
+    <string name="msg_metric_deleted">Запись удалена</string>
+    <string name="stats_averages">Средние значения</string>
+    <string name="avg_weight">Средний вес: %1$.1f кг</string>
+    <string name="weight_change">Изменение веса: %1$+.1f кг</string>
+    <string name="pulse_value">Средний пульс: %1$d уд/мин</string>
+    <string name="steps_value">Среднее число шагов: %1$d</string>
+    <string name="sleep_value">Средний сон: %1$.1f ч</string>
+    <string name="water_value">Средний объём воды: %1$d мл</string>
+    <string name="chart_weight">Вес, кг (последние записи)</string>
+    <string name="chart_steps">Шаги (последние записи)</string>
+
+    <!-- Профиль -->
+    <string name="profile_login">Логин: %1$s</string>
+    <string name="profile_role">Роль: %1$s</string>
+    <string name="role_admin">Администратор</string>
+    <string name="role_client">Клиент</string>
+    <string name="bmi_value">Индекс массы тела: %1$.1f</string>
+    <string name="bmi_unknown">Индекс массы тела: внесите вес в разделе «Показатели»</string>
+    <string name="switch_dark_theme">Тёмная тема</string>
+    <string name="msg_profile_saved">Профиль сохранён</string>
+
+    <!-- Администратор -->
+    <string name="empty_exercises">Справочник упражнений пуст</string>
+    <string name="exercise_meta">%1$s · %2$s · %3$.1f ккал/мин</string>
+    <string name="user_meta">%1$s · %2$s · тренировок: %3$d</string>
+    <string name="dialog_add_exercise">Новое упражнение</string>
+    <string name="dialog_edit_exercise">Редактирование упражнения</string>
+    <string name="dialog_delete_exercise_title">Удалить упражнение?</string>
+    <string name="dialog_delete_exercise_message">Удалить упражнение «%1$s» из справочника?</string>
+    <string name="dialog_delete_user_title">Удалить пользователя?</string>
+    <string name="dialog_delete_user_message">Пользователь «%1$s» будет удалён вместе со всеми его тренировками и показателями.</string>
+    <string name="msg_exercise_saved">Упражнение сохранено</string>
+    <string name="msg_exercise_deleted">Упражнение удалено</string>
+    <string name="msg_role_changed">Роль изменена</string>
+    <string name="msg_user_deleted">Пользователь удалён</string>
+
+    <!-- Сообщения и ошибки -->
+    <string name="msg_register_success">Регистрация прошла успешно</string>
+    <string name="error_empty_login">Введите логин</string>
+    <string name="error_login_format">Логин — не короче 3 символов, без пробелов</string>
+    <string name="error_empty_password">Введите пароль</string>
+    <string name="error_password_short">Пароль должен содержать не менее 6 символов</string>
+    <string name="error_empty_name">Введите имя</string>
+    <string name="error_wrong_credentials">Неверный логин или пароль</string>
+    <string name="error_login_taken">Такой логин уже занят</string>
+    <string name="error_user_not_found">Пользователь не найден</string>
+    <string name="error_workout_not_found">Тренировка не найдена</string>
+    <string name="error_no_exercises">Справочник упражнений пуст — обратитесь к администратору</string>
+    <string name="error_exercise_name_taken">Упражнение с таким названием уже есть</string>
+    <string name="error_exercise_in_use">Упражнение используется в тренировках, удалить его нельзя</string>
+    <string name="error_empty_duration">Введите длительность</string>
+    <string name="error_duration_range">Длительность — от 1 до 600 минут</string>
+    <string name="error_required">Обязательное поле</string>
+    <string name="error_weight_range">Вес — от 20 до 400 кг</string>
+    <string name="error_pulse_range">Пульс — от 30 до 220</string>
+    <string name="error_steps_range">Шаги — от 0 до 100000</string>
+    <string name="error_sleep_range">Сон — от 0 до 24 часов</string>
+    <string name="error_water_range">Вода — от 0 до 10000 мл</string>
+    <string name="error_height_range">Рост — от 100 до 250 см</string>
+    <string name="error_steps_goal_range">Цель — от 1000 до 50000 шагов</string>
+    <string name="error_kcal_range">Расход — от 0.5 до 30 ккал в минуту</string>
+    <string name="error_db">Ошибка базы данных: %1$s</string>
+
+    <!-- Демо-данные -->
+    <string name="seed_admin_name">Администратор</string>
+    <string name="seed_user_anna">Анна Петрова</string>
+    <string name="seed_user_ivan">Иван Сидоров</string>
+
+    <!-- Категории упражнений (порядок важен: номер используется в seed_exercises) -->
+    <string-array name="categories">
+        <item>Кардио</item>
+        <item>Силовые</item>
+        <item>Растяжка</item>
+        <item>Функциональные</item>
+        <item>Игровые</item>
+    </string-array>
+
+    <!-- Начальный справочник: название|номер категории|группа мышц|ккал в минуту|описание -->
+    <string-array name="seed_exercises">
+        <item>Бег трусцой|0|Ноги, всё тело|10.0|Равномерный бег в комфортном темпе</item>
+        <item>Быстрая ходьба|0|Ноги|5.0|Ходьба в активном темпе по ровной поверхности</item>
+        <item>Велотренажёр|0|Ноги|8.0|Вращение педалей с умеренным сопротивлением</item>
+        <item>Эллипсоид|0|Ноги, руки|9.0|Тренировка на эллиптическом тренажёре</item>
+        <item>Скакалка|0|Ноги, плечи|12.0|Прыжки со скакалкой интервалами по минуте</item>
+        <item>Плавание|0|Всё тело|9.5|Плавание вольным стилем в бассейне</item>
+        <item>Гребной тренажёр|0|Спина, ноги|8.5|Гребля с контролем темпа и дыхания</item>
+        <item>Степпер|0|Ноги, ягодицы|8.0|Имитация подъёма по лестнице</item>
+        <item>Ходьба по лестнице|0|Ноги, ягодицы|9.0|Подъём по ступенькам в быстром темпе</item>
+        <item>Жим лёжа|1|Грудь, трицепс|6.0|Жим штанги лёжа на горизонтальной скамье</item>
+        <item>Приседания со штангой|1|Ноги, ягодицы|7.0|Базовое упражнение для ног</item>
+        <item>Становая тяга|1|Спина, ноги|7.5|Подъём штанги с пола с прямой спиной</item>
+        <item>Подтягивания|1|Спина, бицепс|8.0|Подтягивания на перекладине широким хватом</item>
+        <item>Отжимания|1|Грудь, трицепс|7.0|Отжимания от пола, корпус прямой</item>
+        <item>Жим гантелей сидя|1|Плечи|5.5|Жим гантелей над головой сидя</item>
+        <item>Тяга верхнего блока|1|Спина|5.5|Тяга блока к груди широким хватом</item>
+        <item>Сгибание рук с гантелями|1|Бицепс|4.5|Подъём гантелей на бицепс стоя</item>
+        <item>Французский жим|1|Трицепс|4.5|Разгибание рук со штангой лёжа</item>
+        <item>Выпады|1|Ноги, ягодицы|6.5|Выпады вперёд с гантелями</item>
+        <item>Йога|2|Всё тело|3.0|Комплекс асан для гибкости и баланса</item>
+        <item>Пилатес|2|Кор, спина|3.5|Упражнения на мышцы кора и осанку</item>
+        <item>Стретчинг|2|Всё тело|2.5|Статическая растяжка основных групп мышц</item>
+        <item>Утренняя разминка|2|Всё тело|3.0|Лёгкая зарядка для пробуждения</item>
+        <item>Растяжка после бега|2|Ноги|2.5|Заминка и растяжка мышц ног</item>
+        <item>Кроссфит WOD|3|Всё тело|11.0|Комплекс функциональных упражнений на время</item>
+        <item>Табата|3|Всё тело|12.0|Интервалы 20 секунд работы и 10 секунд отдыха</item>
+        <item>Круговая тренировка|3|Всё тело|10.0|Круг из 6–8 упражнений без пауз</item>
+        <item>Берпи|3|Всё тело|11.5|Упор лёжа, прыжок вверх, повтор</item>
+        <item>Планка|3|Кор|4.0|Статическое удержание корпуса в упоре на предплечьях</item>
+        <item>Футбол|4|Ноги, выносливость|9.0|Игра в мини-футбол</item>
+        <item>Баскетбол|4|Ноги, руки|8.0|Игра на площадке 3 на 3</item>
+        <item>Теннис|4|Всё тело|7.5|Одиночная игра на корте</item>
+        <item>Бадминтон|4|Руки, ноги|5.5|Игра в парах</item>
+    </string-array>
+</resources>
